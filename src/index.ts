@@ -1,9 +1,3 @@
-let userAge: any;
+var a: number;
+var b: number;
 
-userAge = 25;
-
-userAge = "twenty-five";
-
-userAge = true;
-
-console.log(userAge);
